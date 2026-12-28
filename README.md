@@ -12,7 +12,7 @@ Your game progress is saved on your phone. When you first open the game we ask i
 
 ## Ads
 
-The game shows a video ad only when you choose to watch one for a reward. The ads come from Google AdMob. To show ads, count them and prevent fraud, Google may process data such as your IP address, device information, the advertising ID of your phone and how you interact with ads. Google explains this at <https://policies.google.com/technologies/partner-sites>
+The game shows a video ad only when you choose to watch one for a reward. The ads come from Google AdMob. To show ads, measure them and prevent fraud, Google may collect and process your IP address (which can show your approximate location), device information, the advertising ID of your phone, how you interact with the app and ads, and crash and performance data. Google explains this at <https://policies.google.com/technologies/partner-sites>
 
 ## Your choice
 
